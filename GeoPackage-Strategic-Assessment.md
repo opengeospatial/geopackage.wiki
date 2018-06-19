@@ -6,11 +6,20 @@ Generally believed to be in good shape, but regular maintenance continues to be 
 * [x] GitHub Version
 * [x] Release Notes
 * [x] SWG Motion
-* [ ] TC Vote - June 7?
+* [x] TC Vote
+* [ ] Publication
 * [ ] Press release
 
+#### 1.3.0
+* [ ] Issues
+  * [ ] [Views](https://github.com/opengeospatial/geopackage/issues/446)
+  * [ ] [Assignable geometries](https://github.com/opengeospatial/geopackage/issues/445)
+  * [ ] [SRS ID alignment](https://github.com/opengeospatial/geopackage/issues/444)
+  * [ ] [Geometry in WKB extents](https://github.com/opengeospatial/geopackage/issues/443)
+  * [ ] https://github.com/opengeospatial/geopackage/issues/442
+
 #### Unfiled
-* [ ] [Open tickets](https://github.com/opengeospatial/geopackage/issues) particularly recent ones by Annette Filer
+* [ ] [Open tickets](https://github.com/opengeospatial/geopackage/issues)
 * [ ] Tile Matrix Set - waiting for further movement from OGC. The OAB approved releasing a draft standard for an open comment period but the commencement of this period was delayed.
 * [ ] Requirements Classes - this would provide consistency with other standards and make capabilities and requirements easier to organize.
 * [ ] Versioning of extensions. There is not currently a clear way to update extensions and maintain reverse compatibility. The SWG took a look at this issue and decided to delay action, but the time may come where further action is necessary.
@@ -36,7 +45,8 @@ We want people to be able to find relevant data in the GeoPackage format quickly
   * [ ] Australian Bureau of Statistics - didn't appear that deep
   * [ ] http://geoplatform.gov has not prioritized GeoPackage support
 * [x] Social Media - no real impact so far
-* [x] TC Plenary announcement - June 7
+* [x] TC Plenary announcement
+* [ ] [OGC Meeting Topic](https://github.com/ogcscotts/TC-Meeting-topics/issues/41)
 * [ ] Others?
 
 #### Guidance
@@ -135,7 +145,7 @@ This activity is focused primarily on NSG profiles but it also addresses some in
   * [ ] Move repository to OGC 
 * [ ] Interoperability Experiment Engineering Report
 * [x] [Draft standard](http://www.geopackage.org/18-000.html)
-* [ ] SWG resolution of discussion topics
+* [ ] SWG resolution of discussion topics - June 25
 * [ ] SWG motion
 * [ ] OAB review
 * [ ] Open comment period
@@ -156,7 +166,7 @@ Image Matters has indicated interest in this. It would allow Context files to be
 
 #### Vector Tiles
 OGC has yet to establish a solution here. It appears to be paralysis by analysis - there are so many ways that this could be done that even after two TC ad hoc meetings, we do not have consensus on a way forward.
-* [ ] Thread on OGC ideas GitHub?
+* [ ] [OGC Meeting Topic](https://github.com/ogcscotts/TC-Meeting-topics/issues/55)
 
 #### 3D Tiles
 Compusult has indicated interest in an extension based on 3D Tiles, which may become an [OGC Community Extension](https://portal.opengeospatial.org/files/?artifact_id=79136). It should be fairly straightforward to implement this in GeoPackage, although SWG members may have differing points of view on implementation details.
