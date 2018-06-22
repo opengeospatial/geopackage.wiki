@@ -14,7 +14,7 @@ Generally believed to be in good shape, but regular maintenance continues to be 
 * [ ] Issues
   * [ ] [Views](https://github.com/opengeospatial/geopackage/issues/446)
   * [ ] [Assignable geometries](https://github.com/opengeospatial/geopackage/issues/445)
-  * [ ] [SRS ID alignment](https://github.com/opengeospatial/geopackage/issues/444)
+  * [x] [SRS ID alignment](https://github.com/opengeospatial/geopackage/issues/444)
   * [ ] [Geometry in WKB extents](https://github.com/opengeospatial/geopackage/issues/443)
   * [ ] https://github.com/opengeospatial/geopackage/issues/442
 
@@ -26,7 +26,7 @@ Generally believed to be in good shape, but regular maintenance continues to be 
 
 #### Tiled Gridded Coverage Extension
 This was released as a [separate document](http://docs.opengeospatial.org/is/17-066r1/17-066r1.html) so that it could be maintained separately. There are no plans to produce another version but this could change.
-* [ ] Update the names of the tests in the ATS (change "elevation" to "coverage") - needs a GitHub issue
+* [x] Update the names of the tests in the ATS (change "elevation" to "coverage")
 
 ### Outreach
 Like any other capability, GeoPackage requires outreach so that members of the geospatial community understand the format and how it can be used as an enabling technology for challenges they are trying to meet. Some ways that we perform outreach include the following:
@@ -40,20 +40,25 @@ We want people to be able to find relevant data in the GeoPackage format quickly
 
 * [x] [data page](http://www.geopackage.org/data.html) - currently very sparse
   * [x] New Zealand
-  * [ ] Minnesota - currently 423 datasets, but a fairly primitive search interface
+  * [x] Minnesota - currently 423 datasets, but a fairly primitive search interface
+  * [x] Australian Bureau of Statistics
+  * [x] Energydata.info
   * [ ] NRL
-  * [ ] Australian Bureau of Statistics - didn't appear that deep
   * [ ] http://geoplatform.gov has not prioritized GeoPackage support
-* [x] Social Media - no real impact so far
+* [x] Social Media - minimal impact so far
 * [x] TC Plenary announcement
 * [ ] [OGC Meeting Topic](https://github.com/ogcscotts/TC-Meeting-topics/issues/41)
 * [ ] Others?
+
+#### Implementations
+The [implementations page](http://www.geopackage.org/implementations.html) provides a curated list of organizations that have indicated GeoPackage support. (This is completely different from the OGC-maintained list.) There is still more work to be done to indoctrinate GPKG as a solution.
+* [ ] [ATAK](https://atakmap.com/)
+* [ ] others
 
 #### Guidance
 Guidance informs potential users of the format, making it easier to use it appropriately and with as little unnecessary effort as possible. This area will continue to evolve. It is difficult to get people to write useful documentation but we will use whatever we can get.
 
 * [x] [getting started guide](http://www.geopackage.org/guidance/getting-started.html) - where new developers should look to understand how GeoPackages are organized. This guide now includes information for the core and all adopted extensions. It is getting positive feedback.
-* [x] [implementations](http://www.geopackage.org/implementations.html) - this is a curated list of organizations that have indicated GeoPackage support. This is completely different from the OGC-maintained list.
 * [x] [Community Extensions](http://www.geopackage.org/extensions.html) - this page contains a curated list of all known community extensions
 * [x] [sample data](http://www.geopackage.org/index.html#sampledata) - a very simple list of sample files. This list is more useful in conjunction with the implementation guide (next item). Perhaps this list can be eliminated if the implementation guide goes live.
 * [ ] **Implementation Guide** - this page catalogs a taxonomy of GeoPackage capabilities and indicates a set of capability levels for each capability. This is a relatively new idea and it remains to be seen whether we have the right approach or not.
@@ -112,40 +117,37 @@ Currently the ETS is in beta. We would like it to become official so that we can
 * [ ] OGC approval
 
 ##### Maintenance
-* [ ] [Open tickets](https://github.com/opengeospatial/ets-gpkg12/issues)
-  * [ ] View support
+* [x] [Open tickets](https://github.com/opengeospatial/ets-gpkg12/issues)
 * [ ] Better reporting
   * [ ] Clearer output report
   * [ ] Version of file
   * [ ] Warnings
-* [ ] Integration with Simple Features test
+* [x] Integration with Simple Features test
 * Acquire additional samples (ongoing)
 
 #### Interoperability Suite
 This is software that allows the user to load a GeoPackage. It will report both standard compliance issues and interoperability issues that fall outside of what can be governed by the standard. We do not currently have an advocate for this activity.
 
 #### Implementations list
-OGC maintains a list of [registered implementations](link?). These can be self-selected, but organizations who have gone through the full certification process are identified appropriately.
+OGC maintains a list of [registered implementations](http://www.opengeospatial.org/resource/products/compliant). These can be self-selected, but organizations who have gone through the full certification process are identified appropriately.
 
 #### Interoperability Tests
 This section describes activities where representatives of software development teams get together and attempt to prove the interoperability of their software with files produced by other groups.
 
-##### Geospatial to the Edge Plugfest (link?)
-This activity is focused primarily on NSG profiles but it also addresses some infrequently explored parts of the standard.
+##### [Geospatial to the Edge Plugfest](http://www.opengeospatial.org/projects/initiatives/geoedgeplugfest)
+This activity is focused primarily on National System for GEOINT (NSG) profiles but it also addresses some infrequently explored parts of the standard.
 
 ### Future Capabilities
 #### Related Tables Extension
-##### Interoperability Experiment
-* [x] Initiation
-* [x] Technology Integration Experiments
-* [x] Engineering Report - submitted, for electronic vote June 21
-
-##### Adoption as a OGC Extension
 * [x] [GitHub Repository](https://github.com/jyutzler/geopackage-related-tables)
   * [ ] Move repository to OGC 
 * [ ] Interoperability Experiment Engineering Report
+  * [x] Initiation
+  * [x] Technology Integration Experiments
+  * [x] Engineering Report submission
+  * [ ] Engineering Report publication - for electronic vote on or around June 21
 * [x] [Draft standard](http://www.geopackage.org/18-000.html)
-* [ ] SWG resolution of discussion topics - June 25
+* [ ] SWG resolution of [discussion topics](https://github.com/opengeospatial/gpkg-rte-ie-er/blob/master/7-discussion.adoc) - June 25
 * [ ] SWG motion
 * [ ] OAB review
 * [ ] Open comment period
@@ -190,3 +192,4 @@ Compusult has presented this idea, but it is unclear whether there is any need t
 * non-SQLite implementations
 * compression
 * synchronization / replication
+* 4D / augmented reality
