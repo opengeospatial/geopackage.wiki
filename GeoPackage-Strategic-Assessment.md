@@ -47,11 +47,11 @@ We want people to be able to find relevant data in the GeoPackage format quickly
   * [ ] http://geoplatform.gov has not prioritized GeoPackage support
 * [x] Social Media - minimal impact so far
 * [x] TC Plenary announcement
-* [ ] [OGC Meeting Topic](https://github.com/ogcscotts/TC-Meeting-topics/issues/41)
+* [x] [OGC Meeting Topic](https://github.com/ogcscotts/TC-Meeting-topics/issues/41)
 * [ ] Others?
 
 #### Implementations
-The [implementations page](http://www.geopackage.org/implementations.html) provides a curated list of organizations that have indicated GeoPackage support. (This is completely different from the OGC-maintained list.) There is still more work to be done to indoctrinate GPKG as a solution.
+The [implementations page](http://www.geopackage.org/implementations.html) provides a curated list of organizations that have indicated GeoPackage support. (This is completely different from the [OGC-maintained list](http://www.opengeospatial.org/resource/products/stats).) There is still more work to be done to indoctrinate GPKG as a solution.
 * [ ] [ATAK](https://atakmap.com/)
 * [ ] others
 
@@ -77,7 +77,7 @@ Guidance informs potential users of the format, making it easier to use it appro
   * [ ] [Schema](http://www.geopackage.org/spec/#extension_schema)
   * [ ] [Metadata](http://www.geopackage.org/spec/#extension_metadata)
 * [Guidance](http://www.geopackage.org/guidance.html) page containing articles for frequently asked questions and non-obvious solutions. Maybe we should also curate a list of public articles. We are starting to see more articles published publicly.
-  * [ ] [Data Modeling](http://www.geopackage.org/guidance/modeling.html)
+  * [x] [Data Modeling](http://www.geopackage.org/guidance/modeling.html)
   * [ ] **Views - we were recently asked about this and we should try to turn something around as quickly as possible**
 
 #### Online Standard
@@ -100,7 +100,7 @@ We want users to be able to find and use the standard as quickly and easily as p
   * [x] 1.1.0 
 
 #### Blog Postings
-I occasionally post articles on http://geopackage.blobspot.com. These tend to be more process and management-based than technical. 
+I occasionally post articles on http://geopackage.blogspot.com. These tend to be more process and management-based than technical. 
 
 ### Verification and Validation
 #### Executable Test Suite (ETS)
@@ -139,15 +139,19 @@ This activity is focused primarily on National System for GEOINT (NSG) profiles 
 
 ### Future Capabilities
 #### Related Tables Extension
-* [x] [GitHub Repository](https://github.com/jyutzler/geopackage-related-tables)
-  * [ ] Move repository to OGC 
+* [x] [GitHub Repository](https://github.com/opengeospatial/geopackage-related-tables)
 * [ ] Interoperability Experiment Engineering Report
   * [x] Initiation
   * [x] Technology Integration Experiments
   * [x] Engineering Report submission
   * [ ] Engineering Report publication - for electronic vote on or around June 21
 * [x] [Draft standard](http://www.geopackage.org/18-000.html)
-* [ ] SWG resolution of [discussion topics](https://github.com/opengeospatial/gpkg-rte-ie-er/blob/master/7-discussion.adoc) - June 25
+* [ ] SWG resolution of [discussion topics](https://github.com/opengeospatial/gpkg-rte-ie-er/blob/master/7-discussion.adoc)
+  * [ ] [Semantics](https://github.com/opengeospatial/geopackage-related-tables/issues/58)
+  * [ ] [Cardinality](https://github.com/opengeospatial/geopackage-related-tables/issues/59)
+  * [ ] [External References](https://github.com/opengeospatial/geopackage-related-tables/issues/60)
+  * [ ] [UUIDs](https://github.com/opengeospatial/geopackage-related-tables/issues/61)
+  * [ ] [Avoiding data duplication](https://github.com/opengeospatial/geopackage-related-tables/issues/62)
 * [ ] SWG motion
 * [ ] OAB review
 * [ ] Open comment period
@@ -168,13 +172,17 @@ Image Matters has indicated interest in this. It would allow Context files to be
 
 #### Vector Tiles
 OGC has yet to establish a solution here. It appears to be paralysis by analysis - there are so many ways that this could be done that even after two TC ad hoc meetings, we do not have consensus on a way forward.
-* [ ] [OGC Meeting Topic](https://github.com/ogcscotts/TC-Meeting-topics/issues/55)
+* [x] [OGC Meeting Topic](https://github.com/ogcscotts/TC-Meeting-topics/issues/55)
+* Next steps?
 
 #### 3D Tiles
 Compusult has indicated interest in an extension based on 3D Tiles, which may become an [OGC Community Extension](https://portal.opengeospatial.org/files/?artifact_id=79136). It should be fairly straightforward to implement this in GeoPackage, although SWG members may have differing points of view on implementation details.
 * [x] Proof of concept
 * [x] Presentation to GPKG SWG
-* [ ] Community Extension
+* [ ] Community Extension 
+  * [x] Drafting
+  * [ ] Online publication
+  * [ ] Adding to geopackage.org
 * [ ] Interoperability Experiment
 * [ ] Draft Standard
 
