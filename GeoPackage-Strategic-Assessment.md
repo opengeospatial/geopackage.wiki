@@ -26,7 +26,26 @@ Generally believed to be in good shape, but regular maintenance continues to be 
 
 #### Tiled Gridded Coverage Extension
 This was released as a [separate document](http://docs.opengeospatial.org/is/17-066r1/17-066r1.html) so that it could be maintained separately. There are no plans to produce another version but this could change.
-* [x] Update the names of the tests in the ATS (change "elevation" to "coverage")
+* [x] [Update the names of the tests in the ATS (change "elevation" to "coverage")](https://github.com/opengeospatial/geopackage-tiled-gridded-coverage/issues/43)
+
+#### Standards Revision Process
+The process has been working well. We have been able to produce new revisions of the standard roughly every year. Individual changes are managed through [Github Issues](https://github.com/opengeospatial/geopackage/issues) and [pull requests](https://github.com/opengeospatial/geopackage/pulls). The process for creating a new GeoPackage revision is as follows:
+
+1. Create a release notes document.
+   1. Reserve an [OGC document number](https://portal.opengeospatial.org/?m=public&subtab=request&tab=1)
+   1. Create a GitHub repository by duplicating an existing repository (e.g., https://github.com/jyutzler/ogc18-024)
+2. Make one or more changes. 
+   1. Open a GitHub issue.
+   1. Commit the GitHub pull request. This causes the [working version](http://www.geopackage.org/spec/) of the standard to be updated. 
+   2. Create a release notes entry. Administrative changes get a line in a table. Substantive changes get a more detailed description.
+3. When the SWG is satisfied that there are enough contents for a change, the SWG moves to approve the release. After that, do the following:
+   1. Mark a [GitHub release](https://github.com/opengeospatial/geopackage/releases)
+   2. Produce a revision system notes is created
+4. OGC approves the revision. For corrigenda, this is basically a rubber-stamp process by the TC. For a minor release, the process is more detailed.
+   1. OAB Review
+   1. Public Comment Period
+   1. Adjudication of public comments
+   1. TC vote
 
 ### Outreach
 Like any other capability, GeoPackage requires outreach so that members of the geospatial community understand the format and how it can be used as an enabling technology for challenges they are trying to meet. Some ways that we perform outreach include the following:
@@ -61,13 +80,10 @@ Guidance informs potential users of the format, making it easier to use it appro
 * [x] [getting started guide](http://www.geopackage.org/guidance/getting-started.html) - where new developers should look to understand how GeoPackages are organized. This guide now includes information for the core and all adopted extensions. It is getting positive feedback.
 * [x] [Community Extensions](http://www.geopackage.org/extensions.html) - this page contains a curated list of all known community extensions
 * [x] [sample data](http://www.geopackage.org/index.html#sampledata) - a very simple list of sample files. This list is more useful in conjunction with the implementation guide (next item). Perhaps this list can be eliminated if the implementation guide goes live.
-* [ ] **Implementation Guide** - this page catalogs a taxonomy of GeoPackage capabilities and indicates a set of capability levels for each capability. This is a relatively new idea and it remains to be seen whether we have the right approach or not.
-  * [x] [soft launch](http://www.geopackage.org/guidance/implementation_guide.html)
-  * [ ] [Capability / sample crosswalk](https://docs.google.com/spreadsheets/d/1ifYhtpp4yPKbBW8fDcfQRP5JzUu7Nck2kWcaIYDLp5o)
-  * [ ] Capability / software crosswalk - should this be integrated with the Howto Guide?
+* [x] [Implementation Guide](http://www.geopackage.org/guidance/implementation_guide.html) - this page catalogs a taxonomy of GeoPackage capabilities and indicates a set of capability levels for each capability, along with samples aligned to each capability level. This is a relatively new idea and it remains to be seen whether we have the right approach or not.
   * [ ] Self-assessment tool? See [Interoperability Suite](#interoperability-suite).
   * [ ] Publicity campaign?
-* [ ] **Howto Guide** - how to produce certain samples. __Is it possible to do this in a way that is vendor agnostic?__ Maybe the SWG should not be responsible for publishing this but that
+* [ ] **Howto Guide** - how to produce certain samples. __Is it possible to do this in a way that is vendor agnostic?__ Maybe the SWG should not be responsible for publishing this.
   * [ ] SHP -> GPKG
   * [ ] WMS -> GPKG
   * [ ] tile pyramid -> GPKG
@@ -146,7 +162,8 @@ This activity is focused primarily on National System for GEOINT (NSG) profiles 
   * [x] Engineering Report submission
   * [ ] Engineering Report publication - for electronic vote on or around June 21
 * [x] [Draft standard](http://www.geopackage.org/18-000.html)
-* [ ] SWG resolution of [discussion topics](https://github.com/opengeospatial/gpkg-rte-ie-er/blob/master/7-discussion.adoc)
+* [ ] SWG resolution of [discussion topics](https://github.com/opengeospatial/gpkg-rte-ie-er/blob/master/7-discussion.adoc) - these did not lead to any substantive changes
+* [x] [Getting Started Guide](https://github.com/opengeospatial/geopackage-related-tables/wiki/Getting-Started)
   * [ ] [Semantics](https://github.com/opengeospatial/geopackage-related-tables/issues/58)
   * [ ] [Cardinality](https://github.com/opengeospatial/geopackage-related-tables/issues/59)
   * [ ] [External References](https://github.com/opengeospatial/geopackage-related-tables/issues/60)
@@ -173,16 +190,15 @@ Image Matters has indicated interest in this. It would allow Context files to be
 #### Vector Tiles
 OGC has yet to establish a solution here. It appears to be paralysis by analysis - there are so many ways that this could be done that even after two TC ad hoc meetings, we do not have consensus on a way forward.
 * [x] [OGC Meeting Topic](https://github.com/ogcscotts/TC-Meeting-topics/issues/55)
+* [x] [community extension](https://github.com/jyutzler/geopackage-vector-tiles/blob/master/spec/1_vector_tiles.adoc) based on [MapBox Vector Tiles](https://github.com/mapbox/vector-tile-spec)
+* [ ] Ad hoc meeting in Stuttgart
 * Next steps?
 
 #### 3D Tiles
 Compusult has indicated interest in an extension based on 3D Tiles, which may become an [OGC Community Extension](https://portal.opengeospatial.org/files/?artifact_id=79136). It should be fairly straightforward to implement this in GeoPackage, although SWG members may have differing points of view on implementation details.
 * [x] Proof of concept
 * [x] Presentation to GPKG SWG
-* [ ] Community Extension 
-  * [x] Drafting
-  * [ ] Online publication
-  * [ ] Adding to geopackage.org
+* [x] [Community Extension](http://www.compusult.net/html/OGC/3DTile_GeoPackage_Ext_Draft.html) 
 * [ ] Interoperability Experiment
 * [ ] Draft Standard
 
