@@ -159,17 +159,17 @@ This activity is focused primarily on National System for GEOINT (NSG) profiles 
 * [ ] Interoperability Experiment Engineering Report
   * [x] Initiation
   * [x] Technology Integration Experiments
-  * [x] Engineering Report submission
-  * [ ] Engineering Report publication - for electronic vote on or around June 21
+  * [x] Engineering Report approval by OGC TC
+  * [ ] Engineering Report publication
 * [x] [Draft standard](http://www.geopackage.org/18-000.html)
-* [ ] SWG resolution of [discussion topics](https://github.com/opengeospatial/gpkg-rte-ie-er/blob/master/7-discussion.adoc) - these did not lead to any substantive changes
+* [x] SWG resolution of [discussion topics](https://github.com/opengeospatial/gpkg-rte-ie-er/blob/master/7-discussion.adoc) - these did not lead to any substantive changes
 * [x] [Getting Started Guide](https://github.com/opengeospatial/geopackage-related-tables/wiki/Getting-Started)
-  * [ ] [Semantics](https://github.com/opengeospatial/geopackage-related-tables/issues/58)
-  * [ ] [Cardinality](https://github.com/opengeospatial/geopackage-related-tables/issues/59)
-  * [ ] [External References](https://github.com/opengeospatial/geopackage-related-tables/issues/60)
-  * [ ] [UUIDs](https://github.com/opengeospatial/geopackage-related-tables/issues/61)
-  * [ ] [Avoiding data duplication](https://github.com/opengeospatial/geopackage-related-tables/issues/62)
-* [ ] SWG motion
+  * [x] [Semantics](https://github.com/opengeospatial/geopackage-related-tables/issues/58)
+  * [ ] ~[Cardinality](https://github.com/opengeospatial/geopackage-related-tables/issues/59)~
+  * [ ] ~[External References](https://github.com/opengeospatial/geopackage-related-tables/issues/60)~
+  * [ ] ~[UUIDs](https://github.com/opengeospatial/geopackage-related-tables/issues/61)~
+  * [x] [Avoiding data duplication](https://github.com/opengeospatial/geopackage-related-tables/issues/62)
+* [x] SWG motion
 * [ ] OAB review
 * [ ] Open comment period
 * [ ] Comment resolution
@@ -191,11 +191,12 @@ Image Matters has indicated interest in this. It would allow Context files to be
 OGC has yet to establish a solution here. It appears to be paralysis by analysis - there are so many ways that this could be done that even after two TC ad hoc meetings, we do not have consensus on a way forward.
 * [x] [OGC Meeting Topic](https://github.com/ogcscotts/TC-Meeting-topics/issues/55)
 * [x] [community extension](https://github.com/jyutzler/geopackage-vector-tiles/blob/master/spec/1_vector_tiles.adoc) based on [MapBox Vector Tiles](https://github.com/mapbox/vector-tile-spec)
+* [ ] [Vector Tiles Pilot](http://www.opengeospatial.org/projects/initiatives/vt-pilot-2018)
 * [ ] Ad hoc meeting in Stuttgart
 * Next steps?
 
 #### 3D Tiles
-Compusult has indicated interest in an extension based on 3D Tiles, which may become an [OGC Community Extension](https://portal.opengeospatial.org/files/?artifact_id=79136). It should be fairly straightforward to implement this in GeoPackage, although SWG members may have differing points of view on implementation details.
+Compusult has indicated interest in an extension based on 3D Tiles, which is now an [OGC Community Extension](https://portal.opengeospatial.org/files/?artifact_id=79136). It should be fairly straightforward to implement this in GeoPackage, although SWG members may have differing points of view on implementation details.
 * [x] Proof of concept
 * [x] Presentation to GPKG SWG
 * [x] [Community Extension](http://www.compusult.net/html/OGC/3DTile_GeoPackage_Ext_Draft.html) 
