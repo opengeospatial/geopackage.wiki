@@ -2,9 +2,9 @@ This document identifies GeoPackage-related capabilities, how well we are doing 
 
 ---
 
-### Encoding Standard 
+## Encoding Standard 
 Generally believed to be in good shape, but regular maintenance continues to be needed.
-#### 1.2.1
+### 1.2.1
 * [x] GitHub Version
 * [x] Release Notes
 * [x] SWG Motion
@@ -12,7 +12,7 @@ Generally believed to be in good shape, but regular maintenance continues to be 
 * [ ] Publication
 * [ ] Press release
 
-#### 1.3.0
+### 1.3.0
 * [ ] Issues
   * [ ] [Views](https://github.com/opengeospatial/geopackage/issues/446)
   * [ ] [Assignable geometries](https://github.com/opengeospatial/geopackage/issues/445)
@@ -20,17 +20,17 @@ Generally believed to be in good shape, but regular maintenance continues to be 
   * [ ] [Geometry in WKB extents](https://github.com/opengeospatial/geopackage/issues/443)
   * [ ] https://github.com/opengeospatial/geopackage/issues/442
 
-#### Unfiled
+### Unfiled
 * [ ] [Open tickets](https://github.com/opengeospatial/geopackage/issues)
 * [ ] Tile Matrix Set - waiting for further movement from OGC. The OAB approved releasing a draft standard for an open comment period but the commencement of this period was delayed.
 * [ ] Requirements Classes - this would provide consistency with other standards and make capabilities and requirements easier to organize.
 * [ ] Versioning of extensions. There is not currently a clear way to update extensions and maintain reverse compatibility. The SWG took a look at this issue and decided to delay action, but the time may come where further action is necessary.
 
-#### Tiled Gridded Coverage Extension
+### Tiled Gridded Coverage Extension
 This was released as a [separate document](http://docs.opengeospatial.org/is/17-066r1/17-066r1.html) so that it could be maintained separately. There are no plans to produce another version but this could change.
 * [x] [Update the names of the tests in the ATS (change "elevation" to "coverage")](https://github.com/opengeospatial/geopackage-tiled-gridded-coverage/issues/43)
 
-#### Standards Revision Process
+### Standards Revision Process
 The process has been working well. We have been able to produce new revisions of the standard roughly every year. Individual changes are managed through [Github Issues](https://github.com/opengeospatial/geopackage/issues) and [pull requests](https://github.com/opengeospatial/geopackage/pulls). The process for creating a new GeoPackage revision is as follows:
 
 1. Create a release notes document.
@@ -51,14 +51,14 @@ The process has been working well. We have been able to produce new revisions of
 
 ---
 
-### Outreach
+## Outreach
 Like any other capability, GeoPackage requires outreach so that members of the geospatial community understand the format and how it can be used as an enabling technology for challenges they are trying to meet. Some ways that we perform outreach include the following:
 * http://geopackage.org
 * Social media
 * Public appearances
 * Public articles
 
-#### Data
+### Data
 We want people to be able to find relevant data in the GeoPackage format quickly and easily. We are not seeing as much public data published in the GeoPackage format as we would like.
 
 * [x] [data page](http://www.geopackage.org/data.html) - currently very sparse
@@ -73,12 +73,12 @@ We want people to be able to find relevant data in the GeoPackage format quickly
 * [x] [OGC Meeting Topic](https://github.com/ogcscotts/TC-Meeting-topics/issues/41)
 * [ ] Others?
 
-#### Implementations
+### Implementations
 The [implementations page](http://www.geopackage.org/implementations.html) provides a curated list of organizations that have indicated GeoPackage support. (This is completely different from the [OGC-maintained list](http://www.opengeospatial.org/resource/products/stats).) There is still more work to be done to indoctrinate GPKG as a solution.
 * [ ] [ATAK](https://atakmap.com/)
 * [ ] others
 
-#### Guidance
+### Guidance
 Guidance informs potential users of the format, making it easier to use it appropriately and with as little unnecessary effort as possible. This area will continue to evolve. It is difficult to get people to write useful documentation but we will use whatever we can get.
 
 * [x] [getting started guide](http://www.geopackage.org/guidance/getting-started.html) - where new developers should look to understand how GeoPackages are organized. This guide now includes information for the core and all adopted extensions. It is getting positive feedback.
@@ -100,7 +100,7 @@ Guidance informs potential users of the format, making it easier to use it appro
   * [x] [Data Modeling](http://www.geopackage.org/guidance/modeling.html)
   * [ ] **Views - we were recently asked about this and we should try to turn something around as quickly as possible**
 
-#### Online Standard
+### Online Standard
 We want users to be able to find and use the standard as quickly and easily as possible. People appear to be happy with what we have here.
 
 * geopackage.org publishing
@@ -119,16 +119,16 @@ We want users to be able to find and use the standard as quickly and easily as p
   * [x] 1.2.0
   * [x] 1.1.0 
 
-#### Blog Postings
+### Blog Postings
 I occasionally post articles on http://geopackage.blogspot.com. These tend to be more process and management-based than technical. 
 
 ---
 
-### Verification and Validation
-#### Executable Test Suite (ETS)
+## Verification and Validation
+### Executable Test Suite (ETS)
 This is software that allows the user to load a GeoPackage and receive a report on any standard compliance issues. It is currently built on top of the OGC TEAM Engine.
 
-##### Adoption
+#### Adoption
 Currently the ETS is in beta. We would like it to become official so that we can maintain proper lists of compliant software implementations.
 * [x] GitHub
 * [x] [Beta Site](http://cite.opengeospatial.org/te2/about/gpkg12/1.2/site/)
@@ -138,7 +138,7 @@ Currently the ETS is in beta. We would like it to become official so that we can
   * [ ] ???
 * [ ] OGC approval
 
-##### Maintenance
+#### Maintenance
 * [x] [Open tickets](https://github.com/opengeospatial/ets-gpkg12/issues)
 * [ ] Better reporting
   * [ ] Clearer output report
@@ -147,22 +147,22 @@ Currently the ETS is in beta. We would like it to become official so that we can
 * [x] Integration with Simple Features test
 * Acquire additional samples (ongoing)
 
-#### Interoperability Suite
+### Interoperability Suite
 This is software that allows the user to load a GeoPackage. It will report both standard compliance issues and interoperability issues that fall outside of what can be governed by the standard. We do not currently have an advocate for this activity.
 
-#### Implementations list
+### Implementations list
 OGC maintains a list of [registered implementations](http://www.opengeospatial.org/resource/products/compliant). These can be self-selected, but organizations who have gone through the full certification process are identified appropriately.
 
-#### Interoperability Tests
+### Interoperability Tests
 This section describes activities where representatives of software development teams get together and attempt to prove the interoperability of their software with files produced by other groups.
 
-##### [Geospatial to the Edge Plugfest](http://www.opengeospatial.org/projects/initiatives/geoedgeplugfest)
+#### [Geospatial to the Edge Plugfest](http://www.opengeospatial.org/projects/initiatives/geoedgeplugfest)
 This activity is focused primarily on National System for GEOINT (NSG) profiles but it also addresses some infrequently explored parts of the standard.
 
 ---
 
-### Future Capabilities
-#### Related Tables Extension
+## Future Capabilities
+### Related Tables Extension
 * [x] [GitHub Repository](https://github.com/opengeospatial/geopackage-related-tables)
 * [ ] Interoperability Experiment Engineering Report
   * [x] Initiation
@@ -183,7 +183,7 @@ This activity is focused primarily on National System for GEOINT (NSG) profiles 
 * [ ] Comment resolution
 * [ ] **TC vote - target of December TC**
 
-#### OWS Context
+### OWS Context
 Image Matters has indicated interest in this. It would allow Context files to be stored in GeoPackages. A context can represent a single common operational picture. This would allow for a separation of GeoPackage data and its presentation.
 * [x] Proof of concept
 * [ ] Discussion Paper
@@ -195,7 +195,7 @@ Image Matters has indicated interest in this. It would allow Context files to be
 * [ ] Interoperability Experiment or other test activity
 * [ ] Draft Standard
 
-#### Vector Tiles
+### Vector Tiles
 OGC has yet to establish a solution here. It appears to be paralysis by analysis - there are so many ways that this could be done that even after two TC ad hoc meetings, we do not have consensus on a way forward.
 * [x] [OGC Meeting Topic](https://github.com/ogcscotts/TC-Meeting-topics/issues/55)
 * [x] [community extension](https://github.com/jyutzler/geopackage-vector-tiles/blob/master/spec/1_vector_tiles.adoc) based on [MapBox Vector Tiles](https://github.com/mapbox/vector-tile-spec)
@@ -203,7 +203,7 @@ OGC has yet to establish a solution here. It appears to be paralysis by analysis
 * [ ] Ad hoc meeting in Stuttgart
 * Next steps?
 
-#### 3D Tiles
+### 3D Tiles
 Compusult has indicated interest in an extension based on 3D Tiles, which is now an [OGC Community Extension](https://portal.opengeospatial.org/files/?artifact_id=79136). It should be fairly straightforward to implement this in GeoPackage, although SWG members may have differing points of view on implementation details.
 * [x] Proof of concept
 * [x] Presentation to GPKG SWG
@@ -211,7 +211,7 @@ Compusult has indicated interest in an extension based on 3D Tiles, which is now
 * [ ] Interoperability Experiment
 * [ ] Draft Standard
 
-#### Multi-resolution vector data
+### Multi-resolution vector data
 Compusult has presented this idea, but it is unclear whether there is any need to standardize it. Maybe a community extension and/or article will be sufficient?
 * [x] Proof of concept
 * [x] Presentation to GPKG SWG
@@ -219,7 +219,7 @@ Compusult has presented this idea, but it is unclear whether there is any need t
 * [ ] Interoperability Experiment
 * [ ] Draft Standard
 
-#### Concepts with no advocate
+### Concepts with no advocate
 * styling / symbology (does this now fall under OWS Context?)
 * point clouds (this may come for free with 3D tiles)
 * non-SQLite implementations
