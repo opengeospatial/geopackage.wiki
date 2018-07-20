@@ -1,5 +1,7 @@
 This document identifies GeoPackage-related capabilities, how well we are doing at achieving those capabilities, and what activities will help us attain them. Ideally this document will help us to identify the highest priority items for future investment. We intend to maintain the document continuously so that it will continue to remain relevant.
 
+---
+
 ### Encoding Standard 
 Generally believed to be in good shape, but regular maintenance continues to be needed.
 #### 1.2.1
@@ -46,6 +48,8 @@ The process has been working well. We have been able to produce new revisions of
    1. Public Comment Period
    1. Adjudication of public comments
    1. TC vote
+
+---
 
 ### Outreach
 Like any other capability, GeoPackage requires outreach so that members of the geospatial community understand the format and how it can be used as an enabling technology for challenges they are trying to meet. Some ways that we perform outreach include the following:
@@ -118,6 +122,8 @@ We want users to be able to find and use the standard as quickly and easily as p
 #### Blog Postings
 I occasionally post articles on http://geopackage.blogspot.com. These tend to be more process and management-based than technical. 
 
+---
+
 ### Verification and Validation
 #### Executable Test Suite (ETS)
 This is software that allows the user to load a GeoPackage and receive a report on any standard compliance issues. It is currently built on top of the OGC TEAM Engine.
@@ -152,6 +158,8 @@ This section describes activities where representatives of software development 
 
 ##### [Geospatial to the Edge Plugfest](http://www.opengeospatial.org/projects/initiatives/geoedgeplugfest)
 This activity is focused primarily on National System for GEOINT (NSG) profiles but it also addresses some infrequently explored parts of the standard.
+
+---
 
 ### Future Capabilities
 #### Related Tables Extension
