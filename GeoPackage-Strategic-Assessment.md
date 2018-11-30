@@ -9,8 +9,8 @@ Generally believed to be in good shape, but regular maintenance continues to be 
 * [x] Release Notes
 * [x] SWG Motion
 * [x] TC Vote
-* [ ] Publication
-* [ ] Press release
+* [x] [Publication](http://www.geopackage.org/spec121/)
+* [ ] Press release - none was issued
 
 ### 1.3.0
 * [ ] Issues
@@ -29,6 +29,15 @@ Generally believed to be in good shape, but regular maintenance continues to be 
 ### Tiled Gridded Coverage Extension
 This was released as a [separate document](http://docs.opengeospatial.org/is/17-066r1/17-066r1.html) so that it could be maintained separately. There are no plans to produce another version but this could change.
 * [x] [Update the names of the tests in the ATS (change "elevation" to "coverage")](https://github.com/opengeospatial/geopackage-tiled-gridded-coverage/issues/43)
+
+### Related Tables Extension
+* [x] GitHub Version
+* [x] Release Notes
+* [x] SWG Motion
+* [x] [Online draft](http://www.geopackage.org/18-000.html)
+* [ ] TC Vote
+* [ ] Publication
+* [ ] Press release
 
 ### Standards Revision Process
 The process has been working well. We have been able to produce new revisions of the standard roughly every year. Individual changes are managed through [Github Issues](https://github.com/opengeospatial/geopackage/issues) and [pull requests](https://github.com/opengeospatial/geopackage/pulls). The process for creating a new GeoPackage revision is as follows:
@@ -83,7 +92,6 @@ Guidance informs potential users of the format, making it easier to use it appro
 
 * [x] [getting started guide](http://www.geopackage.org/guidance/getting-started.html) - where new developers should look to understand how GeoPackages are organized. This guide now includes information for the core and all adopted extensions. It is getting positive feedback.
 * [x] [Community Extensions](http://www.geopackage.org/extensions.html) - this page contains a curated list of all known community extensions
-* [x] [sample data](http://www.geopackage.org/index.html#sampledata) - a very simple list of sample files. This list is more useful in conjunction with the implementation guide (next item). Perhaps this list can be eliminated if the implementation guide goes live.
 * [x] [Implementation Guide](http://www.geopackage.org/guidance/implementation_guide.html) - this page catalogs a taxonomy of GeoPackage capabilities and indicates a set of capability levels for each capability, along with samples aligned to each capability level. This is a relatively new idea and it remains to be seen whether we have the right approach or not.
   * [ ] Self-assessment tool? See [Interoperability Suite](#interoperability-suite).
   * [ ] Publicity campaign?
@@ -104,20 +112,20 @@ Guidance informs potential users of the format, making it easier to use it appro
 We want users to be able to find and use the standard as quickly and easily as possible. People appear to be happy with what we have here.
 
 * geopackage.org publishing
-  * [x] _working version_
-  * [ ] 1.2.1 
-  * [x] 1.2.0
-  * [x] 1.1.0 
-  * [x] 1.0.1
+  * [x] [_working version_](http://www.geopackage.org/spec/)
+  * [x] [1.2.1](http://www.geopackage.org/spec121/) 
+  * [x] [1.2.0](http://www.geopackage.org/spec120/)
+  * [x] [1.1.0](http://www.geopackage.org/spec110/) 
+  * [x] [1.0.1](http://www.geopackage.org/spec101/)
 * PDF publishing
-  * [ ] 1.2.1 
-  * [x] 1.2.0
-  * [x] 1.1.0 
-  * [x] 1.0.1
+  * [x] [1.2.1](https://portal.opengeospatial.org/files/12-128r15) 
+  * [x] [1.2.0](https://portal.opengeospatial.org/files/12-128r14)
+  * [x] [1.1.0](https://portal.opengeospatial.org/files/?artifact_id=64506) 
+  * [x] [1.0.1](https://portal.opengeospatial.org/files/?artifact_id=63378&version=1)
 * Release Notes
   * [ ] 1.2.1 
-  * [x] 1.2.0
-  * [x] 1.1.0 
+  * [x] [1.2.0](https://portal.opengeospatial.org/files/16-126r8)
+  * [x] [1.1.0](https://portal.opengeospatial.org/files/?artifact_id=67120) 
 
 ### Blog Postings
 I occasionally post articles on http://geopackage.blogspot.com. These tend to be more process and management-based than technical. 
@@ -186,10 +194,7 @@ This activity is focused primarily on National System for GEOINT (NSG) profiles 
 ### OWS Context
 Image Matters has indicated interest in this. It would allow Context files to be stored in GeoPackages. A context can represent a single common operational picture. This would allow for a separation of GeoPackage data and its presentation.
 * [x] Proof of concept
-* [ ] Discussion Paper
-  * [x] Presentation to GPKG SWG
-  * [x] TC approval
-  * [ ] Publication 
+* [x] [Discussion Paper](http://docs.opengeospatial.org/dp/18-037r1/18-037r1.html)
 * [ ] **Dependency on updated portrayal standards (style encoding)**
 * [x] Community Extension
 * [ ] Interoperability Experiment or other test activity
