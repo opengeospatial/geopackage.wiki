@@ -208,12 +208,23 @@ Image Matters has indicated interest in this. It would allow Context files to be
 * [ ] Interoperability Experiment or other test activity
 * [ ] Draft Standard
 
-### Vector Tiles
-OGC has yet to establish a solution here. It appears to be paralysis by analysis - there are so many ways that this could be done that even after two TC ad hoc meetings, we do not have consensus on a way forward.
-* [x] [OGC Meeting Topic](https://github.com/ogcscotts/TC-Meeting-topics/issues/55)
-* [x] [community extension](https://github.com/jyutzler/geopackage-vector-tiles/blob/master/spec/1_vector_tiles.adoc) based on [MapBox Vector Tiles](https://github.com/mapbox/vector-tile-spec)
-* [ ] [Vector Tiles Pilot](http://www.opengeospatial.org/projects/initiatives/vt-pilot-2018)
-* [ ] Ad hoc meeting in Stuttgart
+### Tiled Vector Data
+Through the [Vector Tiles Pilot](http://www.opengeospatial.org/projects/initiatives/vt-pilot-2018), OGC is developing interoperable solutions for tiled vector data. There are five (small) proposed extensions as part of this effort:
+1. Vector Tiles
+1. Mapbox Vector Tiles
+1. GeoJSON Vector Tiles
+1. OWS Context (see above)
+1. Vector Tiles Attributes (extends Related Tables Extension)
+
+* GeoPackage Vector Tiles Extensions Engineering Report
+   * [x] Draft posted to pending
+   * [ ] TC adoption
+   * [ ] OGC Publication
+* Vector Tiles Pilot (focusing on portrayal)
+   * [ ] Consensus development
+   * [ ] Draft ER posted to pending
+   * [ ] TC ER adoption
+   * [ ] OGC ER Publication
 * Next steps?
 
 ### 3D Tiles
