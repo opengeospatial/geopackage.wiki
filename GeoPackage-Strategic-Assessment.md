@@ -58,6 +58,14 @@ The process has been working well. We have been able to produce new revisions of
    1. Adjudication of public comments
    1. TC vote
 
+### GitHub Pipeline
+We have a pipeline to manage our [GitHub content](https://github.com/opengeospatial/geopackage). 
+
+* [x] The `gh-pages` branch gets published to geopackage.org.
+* [x] The pipeline will automatically convert any Markdown to HTML.
+* [x] Every time a change is made to the `master` branch, the pipeline generates `spec/index.html` on the `gh-pages` branch from the contents of the `spec` directory on the `master` branch.
+* [ ] Migration to AsciiDoc will allow us to improve the presentation of the various geopackage.org pages. Does the pipeline automatically convert AsciiDoc to HTML like it does with Markdown? Does AsciiDoc support inline checkboxes on bullets?
+
 ---
 
 ## Outreach
