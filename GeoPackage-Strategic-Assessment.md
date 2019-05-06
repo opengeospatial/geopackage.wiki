@@ -14,11 +14,12 @@ Generally believed to be in good shape, but regular maintenance continues to be 
 
 ### 1.3.0
 * [ ] Issues
+  * [ ] Indexing of large tiles tables (https://github.com/opengeospatial/geopackage/issues/464 and https://github.com/opengeospatial/geopackage/issues/480)
   * [ ] [Views](https://github.com/opengeospatial/geopackage/issues/446)
-  * [ ] [Assignable geometries](https://github.com/opengeospatial/geopackage/issues/445)
+  * [x] [Assignable geometries](https://github.com/opengeospatial/geopackage/issues/445)
   * [x] [SRS ID alignment](https://github.com/opengeospatial/geopackage/issues/444)
-  * [ ] [Geometry in WKB extents](https://github.com/opengeospatial/geopackage/issues/443)
-  * [ ] https://github.com/opengeospatial/geopackage/issues/442
+  * [x] [Geometry in WKB extents](https://github.com/opengeospatial/geopackage/issues/443)
+  * [x] https://github.com/opengeospatial/geopackage/issues/442
 
 ### Unfiled
 * [ ] [Open tickets](https://github.com/opengeospatial/geopackage/issues)
@@ -26,16 +27,19 @@ Generally believed to be in good shape, but regular maintenance continues to be 
 * [ ] Requirements Classes - this would provide consistency with other standards and make capabilities and requirements easier to organize.
 * [ ] Versioning of extensions. There is not currently a clear way to update extensions and maintain reverse compatibility. The SWG took a look at this issue and decided to delay action, but the time may come where further action is necessary.
 
-### Tiled Gridded Coverage Extension
-This was released as a [separate document](http://docs.opengeospatial.org/is/17-066r1/17-066r1.html) so that it could be maintained separately. There are no plans to produce another version but this could change.
+### [Tiled Gridded Coverage Extension](http://docs.opengeospatial.org/is/17-066r1/17-066r1.html)
+This was released as a separate document so that it could be maintained separately.
+There are no plans to produce another version but this could change.
 * [x] [Update the names of the tests in the ATS (change "elevation" to "coverage")](https://github.com/opengeospatial/geopackage-tiled-gridded-coverage/issues/43)
+* [x] [Getting Started Guide](http://www.geopackage.org/guidance/extensions/tiled_gridded_coverage_data.html)
 
 ### Related Tables Extension
 * [x] GitHub Version
 * [x] Release Notes
 * [x] SWG Motion
 * [x] [Online draft](http://www.geopackage.org/18-000.html)
-* [ ] TC Vote
+* [x] [Getting Started Guide](https://github.com/opengeospatial/geopackage-related-tables/wiki/Getting-Started)
+* [x] TC Vote
 * [ ] Publication
 * [ ] Press release
 
@@ -51,12 +55,26 @@ The process has been working well. We have been able to produce new revisions of
    2. Create a release notes entry. Administrative changes get a line in a table. Substantive changes get a more detailed description.
 3. When the SWG is satisfied that there are enough contents for a change, the SWG moves to approve the release. After that, do the following:
    1. Mark a [GitHub release](https://github.com/opengeospatial/geopackage/releases)
-   2. Produce a revision system notes is created
+   2. Produce a revision notes document
 4. OGC approves the revision. For corrigenda, this is basically a rubber-stamp process by the TC. For a minor release, the process is more detailed.
    1. OAB Review
    1. Public Comment Period
    1. Adjudication of public comments
    1. TC vote
+5. OGC publishes the revision
+   1. Publication with new "R"
+   1. Associated release notes
+
+### Extension Adoption Process
+1. Produce a draft standard
+1. SWG motion to recommend to the OAB for public comment
+1. OAB review
+1. Public comment period
+1. Comment adjudication
+1. TC presentation and vote
+1. PC/Board of Directors approval
+1. Publication
+1. Press release
 
 ### GitHub Pipeline
 We have a pipeline to manage our [GitHub content](https://github.com/opengeospatial/geopackage). 
@@ -83,6 +101,7 @@ We want people to be able to find relevant data in the GeoPackage format quickly
   * [x] Minnesota - currently 423 datasets, but a fairly primitive search interface
   * [x] Australian Bureau of Statistics
   * [x] Energydata.info
+  * [x] Ordnance Survey
   * [ ] NRL
   * [ ] http://geoplatform.gov has not prioritized GeoPackage support
 * [x] Social Media - minimal impact so far
@@ -131,7 +150,7 @@ We want users to be able to find and use the standard as quickly and easily as p
   * [x] [1.1.0](https://portal.opengeospatial.org/files/?artifact_id=64506) 
   * [x] [1.0.1](https://portal.opengeospatial.org/files/?artifact_id=63378&version=1)
 * Release Notes
-  * [ ] 1.2.1 
+  * [x] [1.2.1](https://portal.opengeospatial.org/files/18-024r1) 
   * [x] [1.2.0](https://portal.opengeospatial.org/files/16-126r8)
   * [x] [1.1.0](https://portal.opengeospatial.org/files/?artifact_id=67120) 
 
@@ -142,20 +161,11 @@ I occasionally post articles on http://geopackage.blogspot.com. These tend to be
 
 ## Verification and Validation
 ### Executable Test Suite (ETS)
-This is software that allows the user to load a GeoPackage and receive a report on any standard compliance issues. It is currently built on top of the OGC TEAM Engine.
-
-#### Adoption
-Currently the ETS is in beta. We would like it to become official so that we can maintain proper lists of compliant software implementations.
-* [x] GitHub
-* [x] [Beta Site](http://cite.opengeospatial.org/te2/about/gpkg12/1.2/site/)
-* [ ] Three implementations
-  * [x] Esri
-  * [x] NGA/BITS
-  * [ ] ???
-* [ ] OGC approval
+This is software that allows the user to load a GeoPackage and receive a report on any standard compliance issues. It is currently built on top of the OGC TEAM Engine and is available on [OGC's CITE page](http://cite.opengeospatial.org/teamengine/about/gpkg12/1.2/site).
 
 #### Maintenance
-* [x] [Open tickets](https://github.com/opengeospatial/ets-gpkg12/issues)
+* [x] [GitHub](https://github.com/opengeospatial/ets-gpkg12)
+  * [x] [Open tickets](https://github.com/opengeospatial/ets-gpkg12/issues)
 * [ ] Better reporting
   * [ ] Clearer output report
   * [ ] Version of file
@@ -169,35 +179,35 @@ This is software that allows the user to load a GeoPackage. It will report both 
 ### Implementations list
 OGC maintains a list of [registered implementations](http://www.opengeospatial.org/resource/products/compliant). These can be self-selected, but organizations who have gone through the full certification process are identified appropriately.
 
-### Interoperability Tests
-This section describes activities where representatives of software development teams get together and attempt to prove the interoperability of their software with files produced by other groups.
-
-#### [Geospatial to the Edge Plugfest](http://www.opengeospatial.org/projects/initiatives/geoedgeplugfest)
-This activity is focused primarily on National System for GEOINT (NSG) profiles but it also addresses some infrequently explored parts of the standard.
+## OGC Innovation Program Activities
+* The [Geospatial to the Edge Plugfest](https://docs.opengeospatial.org/per/18-084.html) is focused primarily on National System for GEOINT (NSG) profiles but it also addresses some infrequently explored parts of the standard.
+* [Mixed Reality Concept Development Study](https://www.opengeospatial.org/projects/initiatives/mixedreality)
 
 ---
 
 ## Future Capabilities
-### Related Tables Extension
-* [x] [GitHub Repository](https://github.com/opengeospatial/geopackage-related-tables)
-* [ ] Interoperability Experiment Engineering Report
-  * [x] Initiation
-  * [x] Technology Integration Experiments
-  * [x] Engineering Report approval by OGC TC
-  * [ ] Engineering Report publication
-* [x] [Draft standard](http://www.geopackage.org/18-000.html)
-* [x] SWG resolution of [discussion topics](https://github.com/opengeospatial/gpkg-rte-ie-er/blob/master/7-discussion.adoc) - these did not lead to any substantive changes
-* [x] [Getting Started Guide](https://github.com/opengeospatial/geopackage-related-tables/wiki/Getting-Started)
-  * [x] [Semantics](https://github.com/opengeospatial/geopackage-related-tables/issues/58)
-  * [ ] ~[Cardinality](https://github.com/opengeospatial/geopackage-related-tables/issues/59)~
-  * [ ] ~[External References](https://github.com/opengeospatial/geopackage-related-tables/issues/60)~
-  * [ ] ~[UUIDs](https://github.com/opengeospatial/geopackage-related-tables/issues/61)~
-  * [x] [Avoiding data duplication](https://github.com/opengeospatial/geopackage-related-tables/issues/62)
-* [x] SWG motion
+### Tiled Vector Data
+Through the [Vector Tiles Pilot](http://www.opengeospatial.org/projects/initiatives/vt-pilot-2018), OGC is developing interoperable solutions for tiled vector data. There are four (small) proposed extensions as part of this effort:
+1. Vector Tiles
+1. Mapbox Vector Tiles
+1. GeoJSON Vector Tiles
+1. Vector Tiles Attributes (extends Related Tables Extension)
+
+There could also be a tie to the OWS Context and Styles extensions (see below).
+
+#### Activities
+* [x] [GeoPackage Vector Tiles Extensions Engineering Report](https://docs.opengeospatial.org/per/18-074.html)
+* [x] [Vector Tiles Pilot Extension Engineering Report](http://docs.opengeospatial.org/per/18-101.html)
+* [ ] Identify an editor
+* [ ] Produce a draft standard
+* [ ] SWG motion to recommend to the OAB for public comment
 * [ ] OAB review
-* [ ] Open comment period
-* [ ] Comment resolution
-* [ ] **TC vote - target of December TC**
+* [ ] Public comment period
+* [ ] Comment adjudication
+* [ ] TC presentation and vote
+* [ ] PC/Board of Directors approval
+* [ ] Publication
+* [ ] Press release
 
 ### OWS Context
 Image Matters has indicated interest in this. It would allow Context files to be stored in GeoPackages. A context can represent a single common operational picture. This would allow for a separation of GeoPackage data and its presentation.
@@ -205,27 +215,13 @@ Image Matters has indicated interest in this. It would allow Context files to be
 * [x] [Discussion Paper](http://docs.opengeospatial.org/dp/18-037r1/18-037r1.html)
 * [ ] **Dependency on updated portrayal standards (style encoding)**
 * [x] Community Extension
+  * [document based](https://github.com/GeoCat/geopackage-owc-spec/blob/master/owc_geopackage_extension.md)
+  * relational (currently under revision)
 * [ ] Interoperability Experiment or other test activity
 * [ ] Draft Standard
 
-### Tiled Vector Data
-Through the [Vector Tiles Pilot](http://www.opengeospatial.org/projects/initiatives/vt-pilot-2018), OGC is developing interoperable solutions for tiled vector data. There are five (small) proposed extensions as part of this effort:
-1. Vector Tiles
-1. Mapbox Vector Tiles
-1. GeoJSON Vector Tiles
-1. OWS Context (see above)
-1. Vector Tiles Attributes (extends Related Tables Extension)
-
-* GeoPackage Vector Tiles Extensions Engineering Report
-   * [x] Draft posted to pending
-   * [ ] TC adoption
-   * [ ] OGC Publication
-* Vector Tiles Pilot (focusing on portrayal)
-   * [ ] Consensus development
-   * [ ] Draft ER posted to pending
-   * [ ] TC ER adoption
-   * [ ] OGC ER Publication
-* Next steps?
+### Styles Extension
+This was discussed during the Vector Tiles Pilot and Vector Tiles Pilot Extension and will be discussed further during the Open Portrayal Framework thread of Testbed 15.
 
 ### 3D Tiles
 Compusult has indicated interest in an extension based on 3D Tiles, which is now an [OGC Community Extension](https://portal.opengeospatial.org/files/?artifact_id=79136). It should be fairly straightforward to implement this in GeoPackage, although SWG members may have differing points of view on implementation details.
@@ -244,9 +240,9 @@ Compusult has presented this idea, but it is unclear whether there is any need t
 * [ ] Draft Standard
 
 ### Concepts with no advocate
-* styling / symbology (does this now fall under OWS Context?)
 * point clouds (this may come for free with 3D tiles)
 * non-SQLite implementations
 * compression
 * synchronization / replication
 * 4D / augmented reality
+* application profile
