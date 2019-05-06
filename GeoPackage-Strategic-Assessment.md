@@ -12,14 +12,15 @@ Generally believed to be in good shape, but regular maintenance continues to be 
 * [x] [Publication](http://www.geopackage.org/spec121/)
 * [ ] Press release - none was issued
 
-### 1.3.0
-* [ ] Issues
-  * [ ] Indexing of large tiles tables (https://github.com/opengeospatial/geopackage/issues/464 and https://github.com/opengeospatial/geopackage/issues/480)
-  * [ ] [Views](https://github.com/opengeospatial/geopackage/issues/446)
+### 1.2.2?
+* [x] Issues
+  * [x] Indexing of large tiles tables (https://github.com/opengeospatial/geopackage/issues/464 and https://github.com/opengeospatial/geopackage/issues/480)
+  * [x] [Views](https://github.com/opengeospatial/geopackage/issues/446)
   * [x] [Assignable geometries](https://github.com/opengeospatial/geopackage/issues/445)
   * [x] [SRS ID alignment](https://github.com/opengeospatial/geopackage/issues/444)
   * [x] [Geometry in WKB extents](https://github.com/opengeospatial/geopackage/issues/443)
   * [x] https://github.com/opengeospatial/geopackage/issues/442
+* [ ] SWG Motion
 
 ### Unfiled
 * [ ] [Open tickets](https://github.com/opengeospatial/geopackage/issues)
