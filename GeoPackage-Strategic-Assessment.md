@@ -34,14 +34,9 @@ There are no plans to produce another version but this could change.
 * [x] [Update the names of the tests in the ATS (change "elevation" to "coverage")](https://github.com/opengeospatial/geopackage-tiled-gridded-coverage/issues/43)
 * [x] [Getting Started Guide](http://www.geopackage.org/guidance/extensions/tiled_gridded_coverage_data.html)
 
-### Related Tables Extension
-* [x] GitHub Version
-* [x] Release Notes
-* [x] SWG Motion
-* [x] [Online draft](http://www.geopackage.org/18-000.html)
+### [Related Tables Extension](http://docs.opengeospatial.org/is/18-000/18-000.html)
 * [x] [Getting Started Guide](https://github.com/opengeospatial/geopackage-related-tables/wiki/Getting-Started)
-* [x] TC Vote
-* [ ] Publication
+* [x] Publication
 * [ ] Press release
 
 ### Standards Revision Process
